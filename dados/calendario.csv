@@ -1,0 +1,89 @@
+data,dia_semana,uc,nome_uc,tipo,sessao
+2026-11-16,segunda,UC1,Inteligência e Raciocínio,Aula Virtual,AV 1
+2026-11-18,quarta,UC2,Programação e Ambientes de Trabalho em IA,Aula Virtual,AV 1
+2026-11-20,sexta,UC3,"Sistemas Inteligentes (manuseamento de dados, análise e visualização)",Aula Virtual,AV 1
+2026-11-23,segunda,UC1,Inteligência e Raciocínio,Aula Virtual,AV 2
+2026-11-25,quarta,UC2,Programação e Ambientes de Trabalho em IA,Aula Virtual,AV 2
+2026-11-27,sexta,UC3,"Sistemas Inteligentes (manuseamento de dados, análise e visualização)",Aula Virtual,AV 2
+2026-11-30,segunda,UC1,Inteligência e Raciocínio,Aula Virtual,AV 3
+2026-12-02,quarta,UC2,Programação e Ambientes de Trabalho em IA,Aula Virtual,AV 3
+2026-12-04,sexta,UC3,"Sistemas Inteligentes (manuseamento de dados, análise e visualização)",Aula Virtual,AV 3
+2026-12-07,segunda,UC1,Inteligência e Raciocínio,Aula Virtual,AV 4
+2026-12-09,quarta,UC2,Programação e Ambientes de Trabalho em IA,Aula Virtual,AV 4
+2026-12-11,sexta,UC1,Inteligência e Raciocínio,Tutoria,Tutoria
+2026-12-14,segunda,UC1,Inteligência e Raciocínio,Aula Virtual,AV 5
+2026-12-16,quarta,UC2,Programação e Ambientes de Trabalho em IA,Aula Virtual,AV 5
+2026-12-18,sexta,UC3,"Sistemas Inteligentes (manuseamento de dados, análise e visualização)",Aula Virtual,AV 4
+2027-01-04,segunda,UC1,Inteligência e Raciocínio,Aula Virtual,AV 6
+2027-01-06,quarta,UC2,Programação e Ambientes de Trabalho em IA,Aula Virtual,AV 6
+2027-01-08,sexta,UC3,"Sistemas Inteligentes (manuseamento de dados, análise e visualização)",Aula Virtual,AV 5
+2027-01-11,segunda,UC1,Inteligência e Raciocínio,Aula Virtual,AV 7
+2027-01-13,quarta,UC2,Programação e Ambientes de Trabalho em IA,Aula Virtual,AV 7
+2027-01-15,sexta,UC3,"Sistemas Inteligentes (manuseamento de dados, análise e visualização)",Aula Virtual,AV 6
+2027-01-18,segunda,UC1,Inteligência e Raciocínio,Aula Virtual,AV 8
+2027-01-20,quarta,UC2,Programação e Ambientes de Trabalho em IA,Aula Virtual,AV 8
+2027-01-22,sexta,UC2,Programação e Ambientes de Trabalho em IA,Tutoria,Tutoria
+2027-01-25,segunda,UC1,Inteligência e Raciocínio,Aula Virtual,AV 9
+2027-01-27,quarta,UC2,Programação e Ambientes de Trabalho em IA,Aula Virtual,AV 9
+2027-01-29,sexta,UC3,"Sistemas Inteligentes (manuseamento de dados, análise e visualização)",Aula Virtual,AV 7
+2027-02-01,segunda,UC1,Inteligência e Raciocínio,Masterclasse,Masterclasse
+2027-02-03,quarta,UC2,Programação e Ambientes de Trabalho em IA,Masterclasse,Masterclasse
+2027-02-05,sexta,UC3,"Sistemas Inteligentes (manuseamento de dados, análise e visualização)",Aula Virtual,AV 8
+2027-02-15,segunda,UC4,Aprendizagem Automática,Aula Virtual,AV 1
+2027-02-17,quarta,UC5,Processamento de Linguagem Natural e LLMs,Aula Virtual,AV 1
+2027-02-19,sexta,UC3,"Sistemas Inteligentes (manuseamento de dados, análise e visualização)",Aula Virtual,AV 9
+2027-02-22,segunda,UC4,Aprendizagem Automática,Aula Virtual,AV 2
+2027-02-24,quarta,UC5,Processamento de Linguagem Natural e LLMs,Aula Virtual,AV 2
+2027-02-26,sexta,UC3,"Sistemas Inteligentes (manuseamento de dados, análise e visualização)",Tutoria,Tutoria
+2027-03-01,segunda,UC4,Aprendizagem Automática,Aula Virtual,AV 3
+2027-03-03,quarta,UC5,Processamento de Linguagem Natural e LLMs,Aula Virtual,AV 3
+2027-03-05,sexta,UC3,"Sistemas Inteligentes (manuseamento de dados, análise e visualização)",Masterclasse,Masterclasse
+2027-03-08,segunda,UC4,Aprendizagem Automática,Aula Virtual,AV 4
+2027-03-10,quarta,UC5,Processamento de Linguagem Natural e LLMs,Aula Virtual,AV 4
+2027-03-12,sexta,UC6,Visão por Computador,Aula Virtual,AV 1
+2027-03-15,segunda,UC4,Aprendizagem Automática,Aula Virtual,AV 5
+2027-03-17,quarta,UC5,Processamento de Linguagem Natural e LLMs,Aula Virtual,AV 5
+2027-03-19,sexta,UC6,Visão por Computador,Aula Virtual,AV 2
+2027-03-30,terça,UC4,Aprendizagem Automática,Aula Virtual,AV 6
+2027-03-31,quarta,UC5,Processamento de Linguagem Natural e LLMs,Aula Virtual,AV 6
+2027-04-02,sexta,UC4,Aprendizagem Automática,Tutoria,Tutoria
+2027-04-05,segunda,UC4,Aprendizagem Automática,Aula Virtual,AV 7
+2027-04-07,quarta,UC5,Processamento de Linguagem Natural e LLMs,Aula Virtual,AV 7
+2027-04-09,sexta,UC6,Visão por Computador,Aula Virtual,AV 3
+2027-04-12,segunda,UC4,Aprendizagem Automática,Aula Virtual,AV 8
+2027-04-14,quarta,UC5,Processamento de Linguagem Natural e LLMs,Aula Virtual,AV 8
+2027-04-16,sexta,UC6,Visão por Computador,Tutoria,Tutoria
+2027-04-19,segunda,UC4,Aprendizagem Automática,Aula Virtual,AV 9
+2027-04-21,quarta,UC5,Processamento de Linguagem Natural e LLMs,Aula Virtual,AV 9
+2027-04-23,sexta,UC6,Visão por Computador,Aula Virtual,AV 4
+2027-04-26,segunda,UC4,Aprendizagem Automática,Masterclasse,Masterclasse
+2027-04-28,quarta,UC5,Processamento de Linguagem Natural e LLMs,Masterclasse,Masterclasse
+2027-04-30,sexta,UC6,Visão por Computador,Aula Virtual,AV 5
+2027-05-03,segunda,UC7,Áreas de Aplicação,Aula Virtual,AV 1
+2027-05-05,quarta,UC8,Explicabilidade e Regulamentação,Aula Virtual,AV 1
+2027-05-07,sexta,UC6,Visão por Computador,Aula Virtual,AV 6
+2027-05-10,segunda,UC7,Áreas de Aplicação,Aula Virtual,AV 2
+2027-05-12,quarta,UC8,Explicabilidade e Regulamentação,Aula Virtual,AV 2
+2027-05-14,sexta,UC6,Visão por Computador,Tutoria,Tutoria
+2027-05-17,segunda,UC7,Áreas de Aplicação,Aula Virtual,AV 3
+2027-05-19,quarta,UC8,Explicabilidade e Regulamentação,Aula Virtual,AV 3
+2027-05-21,sexta,UC6,Visão por Computador,Aula Virtual,AV 7
+2027-05-24,segunda,UC7,Áreas de Aplicação,Aula Virtual,AV 4
+2027-05-26,quarta,UC8,Explicabilidade e Regulamentação,Aula Virtual,AV 4
+2027-05-28,sexta,UC6,Visão por Computador,Aula Virtual,AV 8
+2027-05-31,segunda,UC7,Áreas de Aplicação,Aula Virtual,AV 5
+2027-06-02,quarta,UC8,Explicabilidade e Regulamentação,Aula Virtual,AV 5
+2027-06-04,sexta,UC6,Visão por Computador,Aula Virtual,AV 9
+2027-06-07,segunda,UC7,Áreas de Aplicação,Aula Virtual,AV 6
+2027-06-09,quarta,UC8,Explicabilidade e Regulamentação,Aula Virtual,AV 6
+2027-06-11,sexta,UC6,Visão por Computador,Masterclasse,Masterclasse
+2027-06-14,segunda,UC7,Áreas de Aplicação,Aula Virtual,AV 7
+2027-06-16,quarta,UC8,Explicabilidade e Regulamentação,Aula Virtual,AV 7
+2027-06-18,sexta,UC7,Áreas de Aplicação,Tutoria,Tutoria
+2027-06-21,segunda,UC7,Áreas de Aplicação,Aula Virtual,AV 8
+2027-06-23,quarta,UC8,Explicabilidade e Regulamentação,Aula Virtual,AV 8
+2027-06-25,sexta,UC8,Explicabilidade e Regulamentação,Tutoria,Tutoria
+2027-06-28,segunda,UC7,Áreas de Aplicação,Aula Virtual,AV 9
+2027-06-30,quarta,UC8,Explicabilidade e Regulamentação,Aula Virtual,AV 9
+2027-07-05,segunda,UC7,Áreas de Aplicação,Masterclasse,Masterclasse
+2027-07-07,quarta,UC8,Explicabilidade e Regulamentação,Masterclasse,Masterclasse

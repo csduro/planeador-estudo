@@ -1,0 +1,141 @@
+uc,modulo,topico,dificuldade,estado
+UC1,1. Princípios e conceitos fundamentais da IA e do raciocínio,Introdução à inteligência artificial e ao raciocínio,,por estudar
+UC1,1. Princípios e conceitos fundamentais da IA e do raciocínio,História da inteligência artificial,,por estudar
+UC1,1. Princípios e conceitos fundamentais da IA e do raciocínio,Princípios e conceitos fundamentais da IA e do raciocínio,,por estudar
+UC1,1. Princípios e conceitos fundamentais da IA e do raciocínio,Fundamentos da inteligência artificial,,por estudar
+UC1,2. Inteligência artificial e algoritmos de otimização,Resolução de problemas no domínio da inteligência artificial,,por estudar
+UC1,2. Inteligência artificial e algoritmos de otimização,Estruturas de dados e algoritmos,,por estudar
+UC1,2. Inteligência artificial e algoritmos de otimização,"Algoritmos de procura, otimização",,por estudar
+UC1,2. Inteligência artificial e algoritmos de otimização,Técnicas e abordagens utilizadas para a resolução de problemas de IA,,por estudar
+UC1,3. Lógica e raciocínio em inteligência artificial,Raciocínio dedutivo e indutivo,,por estudar
+UC1,3. Lógica e raciocínio em inteligência artificial,Inferência e demonstração,,por estudar
+UC1,3. Lógica e raciocínio em inteligência artificial,Lógica proposicional e de primeira ordem. Lógica difusa,,por estudar
+UC1,3. Lógica e raciocínio em inteligência artificial,Resolução de problemas através do raciocínio lógico,,por estudar
+UC1,4. Planeamento e raciocínio em inteligência artificial,Definição e importância do planeamento em IA,,por estudar
+UC1,4. Planeamento e raciocínio em inteligência artificial,Métodos de pesquisa e planeamento,,por estudar
+UC1,4. Planeamento e raciocínio em inteligência artificial,Planeamento em ambientes dinâmicos e adversários,,por estudar
+UC1,4. Planeamento e raciocínio em inteligência artificial,Planeamento em sistemas multiagente,,por estudar
+UC2,"1. Python: variáveis, expressões, estruturas de dados, ficheiros, ciclos","Python. Variáveis, expressões e instruções",,por estudar
+UC2,"1. Python: variáveis, expressões, estruturas de dados, ficheiros, ciclos",Python. Fluxo de execução e funções,,por estudar
+UC2,"1. Python: variáveis, expressões, estruturas de dados, ficheiros, ciclos","Python. Estruturas de dados: strings, listas, dicionários e tuplos",,por estudar
+UC2,"1. Python: variáveis, expressões, estruturas de dados, ficheiros, ciclos",Ciclos e iterações,,por estudar
+UC2,"1. Python: variáveis, expressões, estruturas de dados, ficheiros, ciclos",Ficheiros. Controlo de erros,,por estudar
+UC2,"1. Python: variáveis, expressões, estruturas de dados, ficheiros, ciclos",Python. Classes,,por estudar
+UC2,2. Sistemas de bases de dados,Sistemas de bases de dados,,por estudar
+UC2,2. Sistemas de bases de dados,Bases de dados,,por estudar
+UC2,2. Sistemas de bases de dados,SQL. Linguagem de manipulação de dados,,por estudar
+UC2,2. Sistemas de bases de dados,SQL. Linguagem de definição de dados,,por estudar
+UC2,2. Sistemas de bases de dados,MongoDB e ElasticSearch,,por estudar
+UC2,3. Sistemas distribuídos,Sistemas distribuídos,,por estudar
+UC2,3. Sistemas distribuídos,Modelos de serviço em nuvem,,por estudar
+UC2,3. Sistemas distribuídos,Fatores económicos e vantagens da computação em nuvem,,por estudar
+UC2,3. Sistemas distribuídos,Escalabilidade,,por estudar
+UC2,"4. AWS, contentores e plataformas para ciência de dados",Contentores,,por estudar
+UC2,"4. AWS, contentores e plataformas para ciência de dados",Infraestruturas de rede e sistemas de armazenamento,,por estudar
+UC2,"4. AWS, contentores e plataformas para ciência de dados",A AWS em pormenor,,por estudar
+UC2,"4. AWS, contentores e plataformas para ciência de dados",Plataformas para a ciência de dados,,por estudar
+UC3,1. Conceitos básicos de estatística e amostragem em ciência de dados,O que é a ciência de dados?,,por estudar
+UC3,1. Conceitos básicos de estatística e amostragem em ciência de dados,Estatística básica para a ciência de dados,,por estudar
+UC3,1. Conceitos básicos de estatística e amostragem em ciência de dados,Teoria da amostragem e particionamento de dados,,por estudar
+UC3,1. Conceitos básicos de estatística e amostragem em ciência de dados,Probabilidade e variáveis aleatórias,,por estudar
+UC3,1. Conceitos básicos de estatística e amostragem em ciência de dados,Estatística computacional e introdução à aprendizagem estatística,,por estudar
+UC3,"2. Tecnologias inteligentes para dados massivos: Hadoop, Spark e mais",Business Intelligence e fontes de dados,,por estudar
+UC3,"2. Tecnologias inteligentes para dados massivos: Hadoop, Spark e mais",Armazenamento em nuvem,,por estudar
+UC3,"2. Tecnologias inteligentes para dados massivos: Hadoop, Spark e mais",O sistema de ficheiros distribuído HDFS,,por estudar
+UC3,"2. Tecnologias inteligentes para dados massivos: Hadoop, Spark e mais",Ecossistema Hadoop,,por estudar
+UC3,"2. Tecnologias inteligentes para dados massivos: Hadoop, Spark e mais",Apache Spark,,por estudar
+UC3,"2. Tecnologias inteligentes para dados massivos: Hadoop, Spark e mais","Exemplos práticos: Geomarketing, ElasticSearch, HDFS, MapReduce, YARN, Spark",,por estudar
+UC3,3. Análise de dados (título do módulo a confirmar),Análise de dados,,por estudar
+UC3,3. Análise de dados (título do módulo a confirmar),Análise de dados com Pandas,,por estudar
+UC3,3. Análise de dados (título do módulo a confirmar),Séries temporais,,por estudar
+UC3,4. Visualização de dados com ferramentas atuais,Fundamentos da visualização de dados,,por estudar
+UC3,4. Visualização de dados com ferramentas atuais,Power BI – Carga de dados,,por estudar
+UC3,4. Visualização de dados com ferramentas atuais,Power BI – Interface,,por estudar
+UC3,4. Visualização de dados com ferramentas atuais,Power BI – Carga de dashboards na web,,por estudar
+UC3,4. Visualização de dados com ferramentas atuais,Power BI – Gráficos e filtros,,por estudar
+UC3,4. Visualização de dados com ferramentas atuais,Power BI – Modelação avançada,,por estudar
+UC3,4. Visualização de dados com ferramentas atuais,Power BI – Interações e elementos nos gráficos,,por estudar
+UC3,4. Visualização de dados com ferramentas atuais,Power BI – Publicar e o serviço Power BI,,por estudar
+UC3,4. Visualização de dados com ferramentas atuais,Perceção visual,,por estudar
+UC3,4. Visualização de dados com ferramentas atuais,Storytelling,,por estudar
+UC3,4. Visualização de dados com ferramentas atuais,Introdução a RawGraphs,,por estudar
+UC4,1. Modelos supervisionados: classificação e regressão,Introdução e caraterísticas dos problemas de aprendizagem automática supervisionada,,por estudar
+UC4,1. Modelos supervisionados: classificação e regressão,Modelos supervisionados. Classificação,,por estudar
+UC4,1. Modelos supervisionados: classificação e regressão,Modelos supervisionados. Regressão,,por estudar
+UC4,1. Modelos supervisionados: classificação e regressão,Avaliação de sistemas supervisionados de classificação,,por estudar
+UC4,1. Modelos supervisionados: classificação e regressão,Avaliação de sistemas de regressão supervisionados,,por estudar
+UC4,2. Aprendizagem não supervisionada,Introdução e caraterísticas dos problemas de aprendizagem automática não supervisionada,,por estudar
+UC4,2. Aprendizagem não supervisionada,Técnicas de clustering,,por estudar
+UC4,2. Aprendizagem não supervisionada,Considerações práticas para a aprendizagem não supervisionada,,por estudar
+UC4,"3. Deep Learning: fundamentos, arquiteturas, ferramentas e aplicações",Ferramentas e frameworks,,por estudar
+UC4,"3. Deep Learning: fundamentos, arquiteturas, ferramentas e aplicações",Introdução ao Deep Learning,,por estudar
+UC4,"3. Deep Learning: fundamentos, arquiteturas, ferramentas e aplicações",Redes neurais artificiais,,por estudar
+UC4,"3. Deep Learning: fundamentos, arquiteturas, ferramentas e aplicações",Arquiteturas Deep Learning,,por estudar
+UC4,"4. Aprendizagem avançada: reforço, semiestruturada e modelos generativos",Aprendizagem por reforço. Técnicas,,por estudar
+UC4,"4. Aprendizagem avançada: reforço, semiestruturada e modelos generativos",Aprendizagem semiestruturada. Técnicas,,por estudar
+UC4,"4. Aprendizagem avançada: reforço, semiestruturada e modelos generativos",Aprendizagem generativa. Técnica vídeo,,por estudar
+UC4,"4. Aprendizagem avançada: reforço, semiestruturada e modelos generativos",Aprendizagem generativa. ChatGPT,,por estudar
+UC5,1. Introdução ao processamento de linguagem natural,Introdução ao PLN. Conceitos básicos,,por estudar
+UC5,1. Introdução ao processamento de linguagem natural,Introdução ao PLN. Problemas e desafios do PLN,,por estudar
+UC5,1. Introdução ao processamento de linguagem natural,Introdução ao PLN. Tratamento básico de textos,,por estudar
+UC5,1. Introdução ao processamento de linguagem natural,Introdução ao PLN. Avaliação e métricas em PLN,,por estudar
+UC5,2. Transformers para processamento de linguagem natural,Transformers: conceitos e arquitetura,,por estudar
+UC5,2. Transformers para processamento de linguagem natural,Aplicações de Transformers em PLN,,por estudar
+UC5,2. Transformers para processamento de linguagem natural,Modelos de classificação de texto,,por estudar
+UC5,2. Transformers para processamento de linguagem natural,Ferramentas de PLN: comparação e seleção,,por estudar
+UC5,3. Reconhecimento de voz,Tecnologias de reconhecimento de voz,,por estudar
+UC5,3. Reconhecimento de voz,Processamento de áudio,,por estudar
+UC5,3. Reconhecimento de voz,Modelos de análise de sentimentos em áudio,,por estudar
+UC5,3. Reconhecimento de voz,Integração do reconhecimento de voz e da análise de sentimentos,,por estudar
+UC5,3. Reconhecimento de voz,"Avaliação, métricas e casos de utilização",,por estudar
+UC5,4. Assistentes virtuais,Assistentes virtuais,,por estudar
+UC5,4. Assistentes virtuais,Processo de implementação de um agente virtual,,por estudar
+UC5,4. Assistentes virtuais,Exemplos e casos de utilização de assistentes virtuais,,por estudar
+UC6,1. Deteção de objetos,Introdução ao Computer Vision,,por estudar
+UC6,1. Deteção de objetos,Fundamentos matemáticos do Computer Vision,,por estudar
+UC6,1. Deteção de objetos,Configuração do ambiente de trabalho e instalação de dependências,,por estudar
+UC6,1. Deteção de objetos,"Leitura, escrita e geração de imagens em Python",,por estudar
+UC6,1. Deteção de objetos,Deteção de formas elementares em imagens com convoluções,,por estudar
+UC6,1. Deteção de objetos,Deteção de formas em imagens com tensores,,por estudar
+UC6,1. Deteção de objetos,Deteção de imagens com convolução,,por estudar
+UC6,2. Uso de machine learning e de técnicas de classificação,Machine Learning clássico e introdução às redes neurais,,por estudar
+UC6,2. Uso de machine learning e de técnicas de classificação,Introdução ao Deep Learning aplicado a problemas de classificação,,por estudar
+UC6,2. Uso de machine learning e de técnicas de classificação,Classificação de imagens com Machine Learning e o dataset MNIST,,por estudar
+UC6,2. Uso de machine learning e de técnicas de classificação,Introdução às redes neurais em Computer Vision com PyTorch,,por estudar
+UC6,2. Uso de machine learning e de técnicas de classificação,Deep Learning aplicado ao dataset MNIST,,por estudar
+UC6,2. Uso de machine learning e de técnicas de classificação,Transfer Learning aplicado à classificação de tumores,,por estudar
+UC6,2. Uso de machine learning e de técnicas de classificação,Classificação de MNIST com Support Vector Machine e redes neurais,,por estudar
+UC6,2. Uso de machine learning e de técnicas de classificação,O Deep Learning aplicado à classificação,,por estudar
+UC6,3. Segmentação de imagens,O Computer Vision aplicado à segmentação de imagens,,por estudar
+UC6,3. Segmentação de imagens,Segmentação de imagens com PyTorch,,por estudar
+UC6,3. Segmentação de imagens,Segmentação semântica: U-Net no processamento de imagens,,por estudar
+UC6,3. Segmentação de imagens,U-Net – Treino do algoritmo,,por estudar
+UC6,4. Inteligência artificial generativa,Introdução às Generative Adversarial Networks,,por estudar
+UC6,4. Inteligência artificial generativa,Algoritmos de IA generativa em PyTorch,,por estudar
+UC6,4. Inteligência artificial generativa,Aplicação do algoritmo Vanilla-GAN ao MNIST,,por estudar
+UC6,4. Inteligência artificial generativa,Aplicação do algoritmo pix2pix para gerar imagens realistas a partir de desenhos,,por estudar
+UC7,1. Tomada de decisão,Introdução,,por estudar
+UC7,1. Tomada de decisão,Fundamentos da IA na tomada de decisões,,por estudar
+UC7,1. Tomada de decisão,Desafios e futuro da tomada de decisões com IA,,por estudar
+UC7,2. Análise de riscos,Introdução à análise de riscos com IA,,por estudar
+UC7,2. Análise de riscos,Métodos e técnicas de análise de riscos com IA,,por estudar
+UC7,2. Análise de riscos,Desafios e considerações éticas na análise de riscos com IA. Novos paradigmas,,por estudar
+UC7,3. Aplicação de IA em RPA e IoT,Fundamentos de RPA e fundamentos de IoT,,por estudar
+UC7,3. Aplicação de IA em RPA e IoT,Sinergias entre a RPA e a IoT,,por estudar
+UC7,3. Aplicação de IA em RPA e IoT,Desafios e futuro da RPA e da IoT com IA,,por estudar
+UC7,4. Chatbot com IA,Fundamentos e arquiteturas de chatbot com IA,,por estudar
+UC7,4. Chatbot com IA,Aplicações e casos de utilização de chatbots com IA,,por estudar
+UC7,4. Chatbot com IA,Desafios e o futuro dos chatbots de IA,,por estudar
+UC8,1. Fundamentos e práticas de interpretabilidade,Fundamentos da interpretabilidade dos algoritmos,,por estudar
+UC8,1. Fundamentos e práticas de interpretabilidade,(a confirmar) ...ia dos métodos de interpretabilidade,,por estudar
+UC8,2. Modelos interpretáveis e métodos explicativos,Modelos interpretáveis,,por estudar
+UC8,2. Modelos interpretáveis e métodos explicativos,Métodos independentes do modelo,,por estudar
+UC8,2. Modelos interpretáveis e métodos explicativos,Explicações baseadas em exemplos,,por estudar
+UC8,2. Modelos interpretáveis e métodos explicativos,Explicações baseadas em exemplos II,,por estudar
+UC8,3. Interpretabilidade post-hoc de modelos complexos,Métodos globais independentes do modelo,,por estudar
+UC8,3. Interpretabilidade post-hoc de modelos complexos,Métodos locais independentes do modelo,,por estudar
+UC8,3. Interpretabilidade post-hoc de modelos complexos,Interpretabilidade em redes neuronais,,por estudar
+UC8,3. Interpretabilidade post-hoc de modelos complexos,Casos de utilização,,por estudar
+UC8,4. Regulamentação e gestão de riscos,Regulamentação da IA: enquadramento legal e normativo,,por estudar
+UC8,4. Regulamentação e gestão de riscos,Os riscos associados aos algoritmos,,por estudar
+UC8,4. Regulamentação e gestão de riscos,Abordagens de controlo e minimização de riscos em IA,,por estudar
